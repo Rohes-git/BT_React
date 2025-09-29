@@ -5,6 +5,7 @@ import store from "./store";
 export const Run = () => {
     return (
         //Hello from Roheswaran
+        //Finally
         <Provider store={store}>
                 <ChildrenForRedux />
         </Provider>
