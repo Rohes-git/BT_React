@@ -5,7 +5,7 @@ import store from "./store";
 export const Run = () => {
     return (
         //Hello from Roheswaran
-        //Finally
+        //Changes from the bitbucket
         <Provider store={store}>
                 <ChildrenForRedux />
         </Provider>
