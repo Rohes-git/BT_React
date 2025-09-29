@@ -1,0 +1,26 @@
+ // attendance management system
+import "./project.css"
+export const Project = () => {
+    return (
+        <>
+        <div className="div">
+            <nav className="Nav">
+                <ul className="ul">
+                    <li>
+                        <img src={"data:image/png;base64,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"} height={"40px"}></img>
+                    </li>
+                    <li><a href="project.js">Home</a></li>
+                    <li><a href="#">Attendance</a></li>
+                    <li><a href="#">Timetable</a></li>
+                    <li><a href="#">About</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div className="title">
+            <h1>Attendance Management App</h1>
+
+        </div>
+        </>
+    );
+}

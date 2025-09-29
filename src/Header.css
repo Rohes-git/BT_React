@@ -1,0 +1,39 @@
+.Header{
+    border: 1px solid grey;
+    background-color: rgb(249, 241, 241);
+
+}
+.menu{
+    text-align: center;
+}
+
+.ulHeader{
+    display: flex;
+    list-style-type: none;
+    gap: 20px;
+    font-family: cursive;
+    font-size: 12px;
+    padding: 0px;
+    width: auto;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+}
+a{
+    color: black;
+    text-decoration: none;
+}
+a:hover{
+    color: red;
+}
+
+.storeBtn{
+    padding: 5px;
+    margin: 10px;
+    border-radius: 10px;
+    color: blue;
+    background-color: cornflowerblue;
+    font-size: 20px;
+    font-weight: bold;
+}

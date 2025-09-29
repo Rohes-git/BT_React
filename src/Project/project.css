@@ -1,0 +1,30 @@
+.div{
+    background-color: green;
+    border: 1px solid black;
+
+}
+
+.ul{
+    display: flex;
+    list-style-type: none;
+    gap: 50px;
+    padding: 3px;
+    font-family: cursive;
+    font-size: 20px;
+
+}
+
+.title{
+    color: skyblue;
+    display: flex;
+    justify-content: center;
+}
+
+a{
+    color: blue;
+    text-decoration: none;
+}
+
+a:hover{
+    color: red;
+}

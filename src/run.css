@@ -1,0 +1,50 @@
+.prd{
+    border : 1px solid green;
+    display : inline-block;
+    text-align : center;
+    padding : 10px;
+    margin : 20px;
+    background : lightblue;
+
+
+}
+
+.clearbtn{
+    border: 2px solid hsl(204, 100%, 50%);
+    background-color: #8bcc72;
+    font-size: 18px;
+    border-radius : 10px 10px 10px 10px;
+
+}
+
+.card{
+    border : 1px solid green;
+    background-color: lightblue;
+    padding: 20px;
+    margin : 20px;
+    border-radius: 45px;
+    display:inline-block;
+    text-align: center;
+    box-shadow: 2px 2px 10px #888888;
+}
+
+
+.Theme{
+    border : 1px solid green;
+    background-color: black;
+    color: white;
+    display: inline-block;
+
+}
+
+.ul{
+    border : 1px solid skyblue;
+    background-color: skyblue;
+    list-style-type: none;
+    display: flex;
+    padding: 10px;
+    margin : 20px;
+    gap: 10px;
+}
+
+
